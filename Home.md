@@ -1,1 +1,8 @@
-Welcome to the climate-tech-handbook wiki!
+# Welcome!
+
+## Current agile workflow
+
+* Releases are monthly on the 1st
+* Iteration sprints are two weeks long - two iterations per monthly release
+* Releases go into the **[>>>NEXT RELEASE](https://github.com/orgs/climate-tech-handbook/projects/1/views/2)** GitHub Project board.
+* Each iteration should include no more than 15 story points (we are still experimenting with this number)
