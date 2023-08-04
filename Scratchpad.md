@@ -5,7 +5,7 @@
 
 ---
 
-### Netlify .toml for MKDocs
+### Netlify .toml for MKDocs Insiders
 ```
 [build]
     command = "pip install git+https://${GH_TOKEN}@github.com/squidfunk/mkdocs-material-insiders.git && mkdocs build"
