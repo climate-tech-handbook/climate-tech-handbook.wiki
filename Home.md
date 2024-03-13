@@ -12,5 +12,6 @@
 
 ## To predict Drawdown Solutions
 - we used the [SBER Pretrained Model](https://www.sbert.net/docs/pretrained_models.html)
+- **TODO** figure out to check prediction accuracy
 
 [Scratchpad](scratchpad)
