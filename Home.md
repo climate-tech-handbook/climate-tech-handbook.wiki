@@ -10,4 +10,7 @@
 ## To run the Newsletter markdown script
 - `node markdown-map.js`
 
+## To predict Drawdown Solutions
+- we used the [SBER Pretrained Model](https://www.sbert.net/docs/pretrained_models.html)
+
 [Scratchpad](scratchpad)
