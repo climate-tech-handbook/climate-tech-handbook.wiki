@@ -9,7 +9,7 @@
 
 ## Test Mobile TOC
 
-Refer to the "[Mobile TOC PR](https://github.com/climate-tech-handbook/climate-tech-handbook/pull/441)] if you get lost
+Refer to the "[Mobile TOC PR](https://github.com/climate-tech-handbook/climate-tech-handbook/pull/441)]" if you get lost
 
 ## To run the Newsletter markdown script
 - `node markdown-map.js`
