@@ -7,6 +7,8 @@
 * Releases go into the **[>>>NEXT RELEASE](https://github.com/orgs/climate-tech-handbook/projects/1/views/2)** GitHub Project board.
 * Each iteration should include no more than 15 story points (we are still experimenting with this number)
 
+## Test Mobile TOC and if you get lost, .
+
 ## To run the Newsletter markdown script
 - `node markdown-map.js`
 
