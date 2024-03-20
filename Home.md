@@ -7,6 +7,10 @@
 * Releases go into the **[>>>NEXT RELEASE](https://github.com/orgs/climate-tech-handbook/projects/1/views/2)** GitHub Project board.
 * Each iteration should include no more than 15 story points (we are still experimenting with this number)
 
+## To run the Drawdown Solutions predictor:
+
+Step 1: export --blah blah
+
 ## Test Mobile TOC
 
 Refer to the "[Mobile TOC PR](https://github.com/climate-tech-handbook/climate-tech-handbook/pull/441)]" if you get lost
