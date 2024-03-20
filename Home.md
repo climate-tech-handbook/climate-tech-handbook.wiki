@@ -18,6 +18,7 @@ Refer to the "[Mobile TOC PR](https://github.com/climate-tech-handbook/climate-t
 
 ## To run the Newsletter markdown script
 - `node markdown-map.js`
+- See [full documentation instructions](markdown-generator)
 
 ## To predict Drawdown Solutions
 - we used the [SBER Pretrained Model](https://www.sbert.net/docs/pretrained_models.html)
