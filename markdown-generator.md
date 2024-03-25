@@ -28,7 +28,7 @@ Assume each episode has been tagged with a sector name.
 
 `npm install`
 
-### 2. Put the CSV file (**podcast_oringinal.csv and newsletter_updated.csv**) under **src/utils **directory
+### 2. Put the CSV file (podcast_oringinal.csv and newsletter_updated.csv) under src/utils directory
 
 ### 3. Enter src/utils directory
 
