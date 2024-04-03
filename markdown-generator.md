@@ -7,7 +7,7 @@
 
 `cd src/utils/`
 
-`python mcj.py`
+`python3 mcj.py`
 
 ### 3. Formatting Audio URL 
 
