@@ -55,19 +55,23 @@ client = OpenAI(api_key="your_api_key")
 def classify_overview(overview):
   try:
       response = client.chat.completions.create(
-          model="gpt-4-1106-preview",
-          messages=[
-              {
-                  "role": "user",
-                  "content": f"For this content: \\"{overview}\\".\\n Choose one tag for it. The tags are: \\"Biochar Production,Bioplastics,Coastal Wetland Restoration,Distributed Energy Storage,Distributed Solar Photovoltaics,Efficient Aviation,Geothermal Power,Improved Manure Management,Multistrata Agroforestry,Onshore Wind Turbines,Reduced Food Waste,Solar Hot Water,Temperate Forest Restoration,Tropical Forest Restoration,Water Distribution Efficiency.\\"\\n\\nJust response the tag name"
-              }
-          ],
-          temperature=1,
-          max_tokens=25,
-          top_p=1,
-          frequency_penalty=0,
-          presence_penalty=0
-      )
+            model="gpt-3.5-turbo",
+            messages=[
+            {
+              "role": "system",
+              "content": "You are an advisor for a website called The Climate Tech Handbook. Your task is to help job seekers find a podcast episode that corresponds to a solution to climate change based on the Project Drawdown solutions framework.\n\nYou will be provided a description of the podcast. Based on the podcast description, you will name the correct Project Drawdown solution that best matches the content of the podcast episode.\n\nIf there is no exact solution, respond with NONE.\n\nHere is the full list of Project Drawdown solutions to the climate change crisis.\n\n\"Abandoned Farmland Restoration\nAlternative Cement\nAlternative Refrigerants\nBamboo Production\nBicycle Infrastructure\nBiochar Production\nBiogas for Cooking\nBiomass Power\nBioplastics\nBuilding Automation Systems\nBuilding Retrofitting\nCarpooling\nClean Cooking\nCoastal Wetland Protection\nCoastal Wetland Restoration\nComposting\nConcentrated Solar Power\nConservation Agriculture\nDistributed Energy Storage\nDistributed Solar Photovoltaics\nDistrict Heating\nDynamic Glass\nEfficient Aviation\nEfficient Ocean Shipping\nEfficient Trucks\nElectric Bicycles\nElectric Cars\nElectric Trains\nFamily Planning and Education\nFarm Irrigation Efficiency\nForest Protection\nGeothermal Power\nGrassland Protection\nGreen and Cool Roofs\nGrid Flexibility\nHigh-Efficiency Heat Pumps\nHigh-Performance Glass\nHigh-Speed Rail\nHybrid Cars\nImproved Aquaculture\nImproved Cattle Feed\nImproved Fisheries\nImproved Manure Management\nImproved Rice Production\nIndigenous Peoples’ Forest Tenure\nInsulation\nLandfill Methane Capture\nLED Lighting\nLow-Flow Fixtures\nMacroalgae Protection and Restoration\nManaged Grazing\nMethane Digesters\nMethane Leak Management\nMicro Wind Turbines\nMicrogrids\nMultistrata Agroforestry\nNet Zero Buildings\nNuclear Power\nNutrient Management\nOcean Power\nOffshore Wind Turbines\nOnshore Wind Turbines\nPeatland Protection and Rewetting\nPerennial Biomass Production\nPerennial Staple Crops\nPlant-Rich Diets\nPublic Transit\nRecycled Metals\nRecycled Paper\nRecycled Plastics\nRecycling\nReduced Food Waste\nReduced Plastics\nRefrigerant Management\nRegenerative Annual Cropping\nSeafloor Protection\nSeaweed Farming\nSilvopasture\nSmall Hydropower\nSmart Thermostats\nSolar Hot Water\nSustainable Intensification for Smallholders\nSystem of Rice Intensification\nTelepresence\nTemperate Forest Restoration\nTree Intercropping\nTree Plantations (on Degraded Land)\nTropical Forest Restoration\nUtility-Scale Energy Storage\nUtility-Scale Solar Photovoltaics\nWalkable Cities\nWaste to Energy\nWater Distribution Efficiency\"\n\nChoose the most relevant solution for the podcast overview. \nJust respond with the Drawdown solution name. If there is no exact (1:1) corresponding solution for this overview, respond with [NONE].\n\nBefore you respond, please double-check your answer to ensure it is included in the Dropdown solutions and meets my requirements! If NOT, please revise your response.\n\n\n\n"
+            },
+            {
+              "role": "user",
+              "content": f"This is the overview of a podcast, for this content: \"{overview}\".\n\nChoose the most relevant solution for it. The solutions are the Drawdown solutions I provided. \nJust respond with the Drawdown solution name. If there is no exact (1:1) corresponding solution for this overview, respond with [NONE]."
+            }
+            ],
+            temperature=1,
+            max_tokens=106,
+            top_p=1,
+            frequency_penalty=0,
+            presence_penalty=0
+            )
       return response.choices[0].message.content
   except Exception as e:
       print(f"Error: {e}")
