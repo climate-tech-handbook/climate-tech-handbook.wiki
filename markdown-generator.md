@@ -5,7 +5,7 @@
 
 ### 2. Enter src/utils directory
 
-`cd src/utils/`
+`cd src/utils/podcast-analysis`
 
 `python3 mcj.py`
 
