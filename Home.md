@@ -10,7 +10,8 @@
 ## To run the Drawdown Solutions predictor:
 
 Step 1: export --blah blah
-Run the training_stsbenchmark to train the model first and then run this code to fit in the data (descriptions)
+- Run the [training_stsbenchmark](https://www.sbert.net/examples/training/sts/README.html) to train the model first 
+- run this code to fit in the data (descriptions)
 
 ## Test Mobile TOC
 
