@@ -9,7 +9,7 @@
 
 ## To run the Drawdown Solutions predictor:
 - Run the [training_stsbenchmark](https://www.sbert.net/examples/training/sts/README.html) to train the model first 
-- run [Solution Predictor Model](https://github.com/climate-tech-handbook/climate-tech-handbook/pull/451/commits/d8e0493c8cb4b5d95e4c883c2baeffaa6603256b) to fit in the data (descriptions)
+- Run [Solution Predictor Model](https://github.com/climate-tech-handbook/climate-tech-handbook/pull/451/commits/d8e0493c8cb4b5d95e4c883c2baeffaa6603256b) to fit in the data (descriptions)
 
 ## Test Mobile TOC
 
