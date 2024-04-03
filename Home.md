@@ -8,8 +8,6 @@
 * Each iteration should include no more than 15 story points (we are still experimenting with this number)
 
 ## To run the Drawdown Solutions predictor:
-
-Step 1: export --blah blah
 - Run the [training_stsbenchmark](https://www.sbert.net/examples/training/sts/README.html) to train the model first 
 - run this code to fit in the data (descriptions)
 
