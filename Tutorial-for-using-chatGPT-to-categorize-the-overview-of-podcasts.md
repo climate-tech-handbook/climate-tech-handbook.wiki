@@ -10,6 +10,17 @@ Before beginning, ensure you have completed the following prerequisites:
 ## 1. **API Key Setup**
  - Securely store your OpenAI API key in a safe place to avoid hard-coding it in your scripts. Consider using environment variables for enhanced security.
 
+### 1.1 Get your API key
+- Go to the official site of OpenAI.
+[OpenAI API](https://platform.openai.com/docs/overview)
+- Hit the sidebar, then go into the API Keys page.  
+
+![image](https://github.com/climate-tech-handbook/climate-tech-handbook/assets/97133994/b462cece-c33c-4c63-bf20-ef25b103ef11)
+- Create your secret key, save it in your local machine! ;). 
+
+![image](https://github.com/climate-tech-handbook/climate-tech-handbook/assets/97133994/547e98db-15d9-46bc-b65d-a4a9231d9e9b)
+
+
 ## 2. **Data Preparation**
  - Ensure your CSV file, named `podcasts_overview.csv`, is formatted correctly with at least two columns: `URL` and `Overview`. This file should be placed in a folder named `csv` at your project's root.
 
