@@ -4,7 +4,7 @@
 
 - **Where is Della's extractor for Climate Drift etc?**
 -  Della's iFrame generator for [Drawdown Prediction Solutions](https://docs.google.com/spreadsheets/d/1qqQvD1svf0cCRexC5LysRVmIInmZ0Ew7ctJYy9SFrjc/edit#gid=502743981)
-- Jaiwei, Danlin, Sagar's **automate-insertion.js** works - need to figure out extraction workflow and ranking system
+- Jaiwei, Danlin, Sagar's **automate-insertion.js** works after running `npm install csv-parser` - need to figure out extraction workflow and ranking system
 
 ---
 
