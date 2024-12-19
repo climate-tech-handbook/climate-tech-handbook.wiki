@@ -1,5 +1,9 @@
 # Welcome!
 
+[Minh's Figma](https://www.figma.com/design/EN8qnyeOmFvKoOZYMgZPEi/Climate-Tech-Handbook-Contribution?node-id=145-109&t=LZL40FkvyRHxG4yA-1)
+
+---
+
 ## Scripts we're using / testing
 
 - **Where is Della's extractor for Climate Drift etc?**
